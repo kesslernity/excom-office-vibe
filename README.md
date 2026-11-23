@@ -30,10 +30,11 @@ cp -R skills/excom-office ~/.vibe/skills/
 
 Then start `vibe` and type `/` to confirm `excom-office` is listed.
 
-In the chat surface there is no filesystem. Create a skill, paste the name, the
-description and the SKILL.md body, and paste the two reference files into the body
-as well: a body that says to read `references/evidence-rules.md` will look for a
-file that is not there.
+In the web interface, create a skill and paste the name, the description and the
+SKILL.md body, then paste the two reference files into the body as well, or add
+them alongside the skill, which Mistral's documentation says the form allows.
+Without them, a body that says to read `references/evidence-rules.md` will look
+for a file that is not there.
 
 ## Check it loaded
 
@@ -44,10 +45,12 @@ python3 /tmp/amvs/tools/verify.py .agents/skills     # or wherever you installed
 
 `verify.py` is the checker from
 [awesome-mistral-vibe-skills](https://github.com/kesslernity/awesome-mistral-vibe-skills?utm_source=excom-office-vibe-port&utm_medium=readme&utm_campaign=excom-mistral-port).
-It reproduces the loader's own steps: the same front matter regular expression,
-the same YAML parse, and the real `SkillMetadata` schema when `mistral-vibe` is
-installed. This matters because the loader fails silently. A malformed skill
-raises no error, prints nothing and simply does not appear.
+It reproduces the Vibe CLI 2.5.0 loader's own steps: the same front matter
+regular expression, the same YAML parse, and the real `SkillMetadata` schema when
+`mistral-vibe` is installed. This matters because that loader fails silently: a
+malformed skill raises no error, prints nothing and simply does not appear.
+Mistral's release notes say later versions report a skill file that fails to
+parse.
 
 ## What it does not do
 
