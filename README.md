@@ -5,6 +5,12 @@ decision-ready executive brief. Four jobs in one skill: prepare for a committee,
 compare a proposal against the last approved decision, review what a meeting
 decided, and draft the owner follow-ups.
 
+**Start here, free:** [AI Exit Drill, free sample](https://store.kesslernity.com/l/ai-exit-drill-sample?utm_source=github&utm_medium=readme&utm_campaign=excom-mistral-port&utm_content=first_screen_free): practise switching AI vendors before your contract is renewed.
+
+**Rolling Mistral Vibe out?** [When Not to Use AI](https://store.kesslernity.com/l/nusvz/WHENNOT26?utm_source=github&utm_medium=readme&utm_campaign=excom-mistral-port&utm_content=first_screen_paid) is the decision framework your teams need whichever model they run. Use code WHENNOT26 for 15% off until 31 December 2026: $24.65.
+
+**More skills like this:** [137 more for Mistral Vibe](https://github.com/kesslernity/awesome-mistral-vibe-skills?utm_source=github&utm_medium=readme&utm_campaign=excom-mistral-port&utm_content=sibling_skills), and the same library for [Microsoft 365 Copilot](https://github.com/kesslernity/awesome-copilot-agent-skills?utm_source=github&utm_medium=readme&utm_campaign=excom-mistral-port&utm_content=sibling_copilot) and [AWS Quick](https://github.com/kesslernity/awesome-aws-quick-skills?utm_source=github&utm_medium=readme&utm_campaign=excom-mistral-port&utm_content=sibling_aws).
+
 Everything it produces is a draft for human review. It never approves anything,
 never edits an official register, never sends a message.
 
